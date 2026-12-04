@@ -31,6 +31,9 @@ This project demonstrates full-stack development skills, REST API integration, a
   <a href="https://ai-bookstudio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_Website-2ea44f?style=for-the-badge" alt="Live Demo"/>
   </a>
+  <a href="https://github.com/Sneha62524/E-Book-Creator-" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
 </p>
 
 ## ✨ Features
@@ -43,10 +46,6 @@ This project demonstrates full-stack development skills, REST API integration, a
 - 🖼️ **Cover Image Support** — Support for eBook cover images.
 - 📤 **Export Functionality** — Export-related functionality for eBook content.
 - ⚛️ **Responsive React Interface** — A component-based frontend with dedicated pages for the dashboard, editor, profile, and book viewing.
-
-## 🖥️ Screenshots
-
-Screenshots will be added here as the project UI is documented.
 
 ## 📸 Project Screenshots
 
@@ -193,7 +192,7 @@ Do not use real credentials in this README.
 
 ## 🧠 What I Learned
 
-Working on Imprintly provided practical experience with:
+Working on AI BookStudio provided practical experience with:
 
 - Building a full-stack application using the MERN stack.
 - Designing and integrating REST APIs.
@@ -205,11 +204,10 @@ Working on Imprintly provided practical experience with:
 
 ## 🚀 Future Improvements
 
-- Deploy the frontend and backend for public access.
+- Enhance eBook PDF and DOCX export options.
 - Improve automated testing and error handling.
-- Add richer eBook formatting and export options.
+- Add advanced eBook formatting options.
 - Improve accessibility and mobile responsiveness.
-- Add automated checks to the development workflow.
 
 ## 👩‍💻 Author
 
@@ -218,6 +216,7 @@ Working on Imprintly provided practical experience with:
 B.Tech in Computer Science and Engineering | Aspiring Software Developer
 
 - GitHub: [@Sneha62524](https://github.com/Sneha62524)
+- LinkedIn: [Sneha_Verma](www.linkedin.com/in/sneha-verma-a0b213339)
 
 ## 📄 License
 
