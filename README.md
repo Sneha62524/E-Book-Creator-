@@ -217,7 +217,7 @@ Working on AI BookStudio provided practical experience with:
 B.Tech in Computer Science and Engineering | Aspiring Software Developer
 
 - GitHub: [@Sneha62524](https://github.com/Sneha62524)
-- LinkedIn: [Sneha_Verma](www.linkedin.com/in/sneha-verma-a0b213339)
+- LinkedIn: [Sneha Verma](https://www.linkedin.com/in/sneha-verma-a0b213339/)
 
 ## 📄 License
 
@@ -226,5 +226,17 @@ No license has been added to this repository yet. Licensing can be added when th
 ---
 
 <p align="center">
-  <i>Built with React, Node.js, MongoDB, Express, and Google Gemini AI.</i>
+  <strong>Made with 💜 by <a href="https://github.com/Sneha62524">@Sneha62524</a></strong>
+</p>
+
+<p align="center">
+  ⭐ Star this repository if you found it helpful!
+</p>
+
+<p align="center">
+  <a href="https://ai-bookstudio.vercel.app/">Live Demo</a>
+  •
+  <a href="https://github.com/Sneha62524/E-Book-Creator-/issues">Report Bug</a>
+  •
+  <a href="https://github.com/Sneha62524/E-Book-Creator-/issues">Request Feature</a>
 </p>
