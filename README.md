@@ -47,22 +47,23 @@ This project demonstrates full-stack development skills, REST API integration, a
 - 📤 **Export Functionality** — Export-related functionality for eBook content.
 - ⚛️ **Responsive React Interface** — A component-based frontend with dedicated pages for the dashboard, editor, profile, and book viewing.
 
+
 ## 📸 Project Screenshots
 
 ### 🏠 Landing Page
-![Landing Page](Assets/Landing%20Page.jpeg)
+![AI BookStudio Landing Page](Frontend/E-Book%20Creater/Assets/Landing%20Page.jpeg)
 
 ### 📊 Dashboard
-![Dashboard](Assets/Dashboard%20Page.jpeg)
+![AI BookStudio Dashboard](Frontend/E-Book%20Creater/Assets/Dashboard%20Page.jpeg)
 
 ### ✨ Features
-![Features](Assets/Features%20Page.jpeg)
+![AI BookStudio Features](Frontend/E-Book%20Creater/Assets/Features%20Page.jpeg)
 
 ### ✍️ Book Editor
-![Editor](Assets/Editor%20Page.jpeg)
+![AI BookStudio Editor](Frontend/E-Book%20Creater/Assets/Editor%20Page.jpeg)
 
 ### 🔐 Login Page
-![Login](Assets/LoginPage.jpeg)
+![AI BookStudio Login](Frontend/E-Book%20Creater/Assets/LoginPage.jpeg)
 
 
 ## 🛠️ Tech Stack
