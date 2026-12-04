@@ -41,18 +41,30 @@ This project demonstrates full-stack development skills, REST API integration, a
 
 Screenshots will be added here as the project UI is documented.
 
-<!-- Add screenshots to a folder such as docs/screenshots/ and replace the examples below. -->
 
-<!--
-### Landing Page
-![Imprintly Landing Page](docs/screenshots/landing-page.png)
+<p align="center">
+  <a href="https://ai-bookstudio.vercel.app/">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_Website-2ea44f?style=for-the-badge" alt="Live Demo"/>
+  </a>
+</p>
 
-### Dashboard
-![Imprintly Dashboard](docs/screenshots/dashboard.png)
+## 📸 Project Screenshots
 
-### eBook Editor
-![Imprintly eBook Editor](docs/screenshots/ebook-editor.png)
--->
+### 🏠 Landing Page
+![Landing Page](Assets/Landing%20Page.jpeg)
+
+### 📊 Dashboard
+![Dashboard](Assets/Dashboard%20Page.jpeg)
+
+### ✨ Features
+![Features](Assets/Features%20Page.jpeg)
+
+### ✍️ Book Editor
+![Editor](Assets/Editor%20Page.jpeg)
+
+### 🔐 Login Page
+![Login](Assets/LoginPage.jpeg)
+
 
 ## 🛠️ Tech Stack
 
