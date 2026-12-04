@@ -24,7 +24,14 @@
 
 This project demonstrates full-stack development skills, REST API integration, authentication, database operations, and integration with a generative AI service.
 
-> **Project status:** Local development. Public deployment is not available yet.
+> **Project Status:** Successfully deployed and live.
+
+
+<p align="center">
+  <a href="https://ai-bookstudio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_Website-2ea44f?style=for-the-badge" alt="Live Demo"/>
+  </a>
+</p>
 
 ## ✨ Features
 
@@ -40,13 +47,6 @@ This project demonstrates full-stack development skills, REST API integration, a
 ## 🖥️ Screenshots
 
 Screenshots will be added here as the project UI is documented.
-
-
-<p align="center">
-  <a href="https://ai-bookstudio.vercel.app/">
-    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_Website-2ea44f?style=for-the-badge" alt="Live Demo"/>
-  </a>
-</p>
 
 ## 📸 Project Screenshots
 
